@@ -1,0 +1,51 @@
+/* public/css/warranty.css */
+.warranty-page { max-width: 1100px; margin: 0 auto; }
+
+/* shield icon box */
+.icon-shield {
+    width:56px;height:56px;border-radius:10px;
+    background: linear-gradient(90deg,#28c7f3,#6b7bff);
+}
+
+/* tabs */
+.warranty-tabs { list-style:none; padding:0; margin:0; display:flex; gap:12px; }
+.warranty-tabs .nav-link {
+    border-radius: 999px;
+    padding:8px 22px;
+    color:#0d6efd;
+    background: #f2f8fc;
+    border: none;
+    font-weight:600;
+}
+.warranty-tabs .nav-link.active {
+    color:#fff;
+    background: linear-gradient(90deg,#1aa7e0,#6b7bff);
+    box-shadow: 0 3px 10px rgba(107,123,255,0.12);
+}
+
+/* search card */
+.search-card { border-radius:12px; border:1px solid rgba(10,120,140,0.05); }
+.serial-input { background:#f5f7fa; border-radius:8px; border:1px solid #eee; padding:12px 14px; }
+.check-btn {
+    background: linear-gradient(90deg,#8fe1ff,#60a5fa);
+    color:#fff; border:none; padding:10px 16px; border-radius:8px;
+}
+
+/* claims */
+.claim-card { border-radius:10px; border:1px solid #eef6f9; }
+.status-badge { padding:6px 10px; border-radius:12px; font-size:12px; text-transform:lowercase; }
+.status-badge.approved { background:#d7f5e6; color:#0b7a3a; }
+.status-badge.in-progress { background:#e9f5ff; color:#0b6fa8; }
+.status-badge.pending { background:#fff3cd; color:#856404; }
+
+/* submit btn gradient */
+.btn-submit {
+    background: linear-gradient(90deg,#8e3ff6,#ff66c4);
+    color:#fff; border:none; padding:12px 18px; border-radius:8px;
+}
+
+/* responsive */
+@media (max-width:767px) {
+    .warranty-page { padding: 12px; }
+    .warranty-tabs { flex-wrap:wrap; }
+}

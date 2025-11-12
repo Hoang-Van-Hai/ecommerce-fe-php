@@ -10,7 +10,7 @@ class DashboardController extends Controller
 {
     public function index()
     {
-        // DỮ LIỆU GIẢ NHƯ HÌNH BẠN GỬI
+        
         $revenue = 34200;
         $activeOrders = 1140;
         $totalProducts = 342;
